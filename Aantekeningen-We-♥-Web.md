@@ -1,4 +1,4 @@
-# Welcome to the we-love-web-notes wiki!
+#Aantekeningen We ♥ Web
 
 ## 19-09 We ♥ Web Toegankelijk
 
@@ -27,10 +27,10 @@ Lezen = effort - > Hou het simpel
 * Verplicht telefoonnummer
 * Whatsapp optie
 
-## We ♥ Web met Tim Borst
+## 06-10 We ♥ Web met Tim Borst
 Geen aantekeningen
 
-## We ♥ Web met Ischa Gast
+## 20-10 We ♥ Web met Ischa Gast
 
 ### Correcte HTML
 * Koppen structuur juist
