@@ -1,11 +1,7 @@
 # Code en documentatie review
 
 **Het doel van deze opdracht is om meer inzicht te krijgen in mijn eigen capaciteiten, en die van anderen. Ik heb bij drie studenten in hun repositories gekeken. Ik heb gekeken naar de HTML, CSS en de documentatie.**
-
-Beschrijf per student wat je geleerd hebt, liefst met links naar referenties en bronnen, of extra onderzoek.
  
-Beschrijf en link hierna naar iets dat je bij anderen niet gezien hebt, maar wat jij wel doet in jouw eigen werk.
-
 ## [Jason](https://github.com/Jason2426)
 
 Als eerst heb ik de repository van Jason bekeken, specifiek [the client website](https://github.com/Jason2426/the-client-website). Wat mij meteen opviel was de READ.ME. Ik heb zelf niet vaak een READ.ME geschreven en dat heeft Jason wel. Alles is duidelijk beschreven en hij laat zien hoe hij te werk is gegaan. 
@@ -17,3 +13,23 @@ Ook heb ik in de code gezien dat Jason bij de grid template een minmax gebruikt.
 `grid-template-columns: repeat(2, minmax(0, 1fr));`
 
 https://github.com/Jason2426/the-client-website/blob/d12751a82a289456264d11ce697373dd1fe1bba5/styles/styles.css#L58-L59
+
+
+## [Gita](https://github.com/gitazeinstra)
+
+[the client website](https://github.com/gitazeinstra/the-client-website)
+
+Ook heb ik in de HTML en CSS code van Gita gekeken. Ik heb gezien dat dat ze ID selectors gebruikt. Daar heb ik zelf niet aan gedacht. Ik heb alleen class selectors gebruikt. Ook zag ik dat Gita `data-aos` en `blockquote` in haar code heeft staan. Ik heb geleerd dat aos animation on scroll betekent,  het maakt het mogelijk om elementen te animeren terwijl je naar boven en naar boven scrolt. `blockquote` laat zien dat een de tekst een quote is. 
+Ook zag ik dat Gita media screen gebruikt, terwijl ik alleen media gebruik voor de media query. 
+` media screen @media  screen and (max-width: 700px)`
+
+scroll up button 
+![f26lAZaJ1r](https://github.com/Hadil24A/we-love-web-notes/assets/144008714/f2d3ac86-c601-4742-9175-474e138fdfe1)
+
+
+## [Jesse](https://github.com/OvenMagnetron)
+
+Ik heb naar de [look and feel custum properties](https://github.com/OvenMagnetron) repository van Jesse gekeken. Wat mij opviel is dat hij voor de input ook nog andere elementen gebruikt zoals value en checked. Checked geeft aan dat een <input>-element vooraf geselecteerd moet zijn wanneer de pagina wordt geladen.
+Ook gebruikt Jesse een variabel voor meerdere dingen. Niet allen de kleur. [Zie hier. ](https://github.com/OvenMagnetron/look-and-feel-custom-properties/blob/15384d281dd020010093bcec9c4b67a90cd7f299/styles/style.css#L156) [Nog een voorbeeld.](https://github.com/OvenMagnetron/look-and-feel-custom-properties/blob/15384d281dd020010093bcec9c4b67a90cd7f299/styles/style.css#L187)
+
+Wat ik nog meer opviel was de carousel. Ik heb geleerd hoe je dat moet maken. [Zie hier de carousel](https://github.com/OvenMagnetron/look-and-feel-custom-properties/blob/15384d281dd020010093bcec9c4b67a90cd7f299/styles/style.css#L228-L262)
