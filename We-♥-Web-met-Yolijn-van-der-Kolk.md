@@ -1,4 +1,4 @@
-## Yolijn van der Kolk - NL Design System - 24/11
+## 24-11 Yolijn van der Kolk - NL Design System 
 
 Design system: stijlgids, design-kit, componenten-bibliotheek, richtlijnen teksten en microcopy, gedeelde inzichten vanuit user-onderzoek, goed geteste patronen.
 
