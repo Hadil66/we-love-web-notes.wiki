@@ -14,12 +14,16 @@ Als eerst heb ik de repository van Jason bekeken, specifiek [the client website]
 
 Ook heb ik in de code gezien dat Jason bij de grid template een minmax gebruikt. Ik heb dat nooit gebruikt en weet nu dat het betekent dat een kolom kan stretchen tot er genoeg ruimte is voor een andere kolom.
 
+Jason heeft ook aan CSS nesting gedaan. Dat hebben we deze week gehad, maar ik wist er zelf niks over en heb het zelf ook nog niet gebruikt.
+`   & a {`
+
 `grid-template-columns: repeat(2, minmax(0, 1fr));`
 
 ### BRONNEN
 
 * https://github.com/Jason2426/the-client-website/tree/d12751a82a289456264d11ce697373dd1fe1bba5
 * https://github.com/Jason2426/the-client-website/blob/d12751a82a289456264d11ce697373dd1fe1bba5/styles/styles.css#L58-L59
+* https://github.com/Jason2426/the-client-website/blob/d12751a82a289456264d11ce697373dd1fe1bba5/styles/styles.css#L16-L34
 
 
 ## [Gita](https://github.com/gitazeinstra)
