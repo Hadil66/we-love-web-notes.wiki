@@ -26,7 +26,3 @@ Lezen = effort - > Hou het simpel
 * Gebarentaal
 * Verplicht telefoonnummer
 * Whatsapp optie
-
-## 06-10 We ♥ Web met Tim Borst
-Geen aantekeningen
-
