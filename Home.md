@@ -1,1 +1,1 @@
-In deze wiki staan mijn aatekeningen van de gastsprekers.
+In deze wiki staan mijn aantekeningen van de gastsprekers.
