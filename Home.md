@@ -1,1 +1,1 @@
-Welcome to the we-love-web-notes wiki!
+# In deze wiki staan mijn aatekeningen van de gastsprekers.
