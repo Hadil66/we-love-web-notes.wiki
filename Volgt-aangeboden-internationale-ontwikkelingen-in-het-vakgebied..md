@@ -1,6 +1,5 @@
 ## X
 <img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/86877cb7-0f44-4503-b54c-4e37a62cc3c5" width="300px">
-<img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/afe44669-487a-486a-874b-525d1e922c4a" width="300px">
 <img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/60a6c914-08f3-4b28-9991-52e21a727840" width="300px">
 
 ## Mailing list
