@@ -18,3 +18,11 @@
 <img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/43209031-8b97-44b2-ac74-401f28f55fbb" width="200px">
 <img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/9974773d-755c-4842-8c40-b09c2676eb97" width="200px">
 <img src="https://github.com/Hadil24A/we-love-web-notes/assets/144008714/feacf6c2-607e-43a9-ad85-d77f8d1f387d" width="200px">
+
+## Nieuwe newsletters
+> JavaScript weekly
+
+> Bytes
+<img src="https://github.com/Hadil66/we-love-web-notes/assets/144008714/1edd8158-1910-4256-8142-f9a0a0f02e1c" width="200px">
+
+> 
