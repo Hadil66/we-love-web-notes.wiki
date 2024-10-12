@@ -1,9 +1,5 @@
 > Web performance consultant
 
-Web performance consultant 
-
-## Part one:
-
 3 months to build an mvp
 
 New business: 
@@ -60,7 +56,7 @@ You don’t know your customers yet, so don’t pay for adds early on.
 - Delay funding
 - There’s beauty in constraints: makes you prioritise better
 
-## Part two: How do we learn more effectively
+### How do we learn more effectively
 
 ### What’s involved in ‘learning’
 
