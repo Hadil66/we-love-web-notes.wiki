@@ -2,15 +2,15 @@
 
 **Tech stack**
 
-Vue nuxt ->
+* Vue nuxt ->
 
-Datocms ->
+* Datocms ->
 
-Netlify ->
+* Netlify ->
 
-Shopify ->
+* Shopify ->
 
-Gsap -> motion one
+* Gsap -> motion one
 
 **Creative developer**
 
@@ -21,35 +21,35 @@ Creative vrijheid
 
 **Case study**
 
-Chainzoku
+* Chainzoku
 
-Mobile: alles een drag (scroll v swipe)
+* Mobile: alles een drag (scroll v swipe)
 
-404
+* 404
 
-Performance
+* Performance
 
-4444 dom elementen
+* 4444 dom elementen
 
-Pearl
+* Pearl
 
-Shaders
+* Shaders
 
-IAAH
+* IAAH
 
-Geanimeerde grid
+* Geanimeerde grid
 
-Accessibility
+* Accessibility
 
-Contrast.isaccessibile()
+* Contrast.isaccessibile()
 
-Get-contrast
+* Get-contrast
 
-Apca-w3
+* Apca-w3
 
-**Take aways**
+* **Take aways**
 
-Je leert iedere keer wat bij
+* Je leert iedere keer wat bij
 
 Tip:
 
